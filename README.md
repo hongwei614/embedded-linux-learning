@@ -7,6 +7,7 @@
 - c
 - Makefile
 - linux-app-programming
+- linux-socket-programming
 
 ## c/array
 
